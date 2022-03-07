@@ -8,4 +8,4 @@ Day 4, Jum'at, 4 Maret 2022
 Penginstalan Apache, Php, MySql, Git, di terminal linux.
 Day 5, Sabtu, 5 Maret 2022
 Pembelajaran perbedaan tentang git dan github.
-Day 6,
+Day 6
