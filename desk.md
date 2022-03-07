@@ -11,3 +11,5 @@ Day 4 Jumat
 Hari ini kita diberi materi yaitu cara menginstal apache, php dan membuat akun gitHub
 Day 5 Sabtu
     Untuk hari ini sudah mulai membiasakan dan mulai agak nyaman dengan tempat ini. Hari ini banyak yang sedang sakit mentor kita juga sakit akhirnya kita belajar secara mandiri dengan arahan senior disini
+Day 6 Senin
+    hari ini diberi materi tentang Git dengan diberi link youtube untuk ditonton. dari pembimbing mengatakan bahwa disini lebih banyak belajar  mandiri bukan hanya kami tapi semua sg disini
