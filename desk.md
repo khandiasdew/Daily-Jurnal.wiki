@@ -6,10 +6,13 @@ Day 2 Rabu
 
 Day 3 Kamis
     Mulai membiasakan diri dengan tempat. Meja sedang proses pembuatan dan Alhamdulillah selesai dihari itu juga . Brifing dan mulai diberi tugas kebersihan atau piket seperti yang lainnya. 
+
 Day 4 Jumat
      Mulai melaksanakan sesuai jadwal piket dan meja sudah tersedia. Lebih sering keluar kamar dari sebelumnya.
 Hari ini kita diberi materi yaitu cara menginstal apache, php dan membuat akun gitHub
+
 Day 5 Sabtu
     Untuk hari ini sudah mulai membiasakan dan mulai agak nyaman dengan tempat ini. Hari ini banyak yang sedang sakit mentor kita juga sakit akhirnya kita belajar secara mandiri dengan arahan senior disini
+
 Day 6 Senin
     hari ini diberi materi tentang Git dengan diberi link youtube untuk ditonton. dari pembimbing mengatakan bahwa disini lebih banyak belajar  mandiri bukan hanya kami tapi semua sg disini
