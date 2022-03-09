@@ -17,4 +17,4 @@ Day 6, Senin, 7 Maret 2022
 Diberi materi berupa tutorial youtube tentang git.
 
 Day 7,Selasa, 8 Maret 2022
-Penugasan pembuattan repositori di git melalui github.
+Penugasan pembuatan repositori di git melalui github.
