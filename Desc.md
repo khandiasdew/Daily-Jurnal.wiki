@@ -16,3 +16,6 @@ Day 5 Sabtu
 
 Day 6 Senin
     Hari ini diberi materi tentang Git dengan diberi link youtube untuk ditonton. Dari pembimbing mengatakan bahwa disini lebih banyak belajar mandiri bukan hanya kami tapi semua yang disini.
+
+Day 7 selasa
+Keadaan mentor belum sehat sepenuhnya jadi kita di beri tugas mempraktekkan menggunakan git dan git hub
