@@ -22,5 +22,5 @@ Penugasan pembuatan repositori di git melalui github.
 Day 8, Rabu, 9 Maret 2022
 Pemberian materi dasar-dasar HTML.
 
-Day 9, Rabu, 10 Maret 2022
+Day 9, Kamis, 10 Maret 2022
 Pembuatan Web HTML Biografi Tokoh Islami.
