@@ -16,5 +16,11 @@ Pembelajaran perbedaan tentang git dan github.
 Day 6, Senin, 7 Maret 2022
 Diberi materi berupa tutorial youtube tentang git.
 
-Day 7,Selasa, 8 Maret 2022
+Day 7, Selasa, 8 Maret 2022
 Penugasan pembuatan repositori di git melalui github.
+
+Day 8, Rabu, 9 Maret 2022
+Pemberian materi dasar-dasar HTML.
+
+Day 9, Rabu, 10 Maret 2022
+Pembuatan Web HTML Biografi Tokoh Islami.
