@@ -19,3 +19,7 @@ Day 6 Senin
 
 Day 7 Selasa
 Keadaan mentor belum sehat sepenuhnya jadi kita di beri tugas mempraktekkan menggunakan git dan git hub
+
+
+day1 materi pembelajaran   21 maret 2022
+        alhamdulillah hari ini mulai yang langsung dibimbing oleh mentor dan pembelajaran pertama materi php dasar 
